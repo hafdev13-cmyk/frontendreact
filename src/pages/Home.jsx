@@ -16,7 +16,7 @@ export default function Home() {
       <div><h1>Goods that get better the longer you keep them.</h1>
         <p>Considered clothing, homeware and tools from makers we trust. Free delivery over $75.</p>
         <Link className="btn" to="/shop">Shop the collection</Link></div>
-      <img src="https://picsum.photos/seed/loom-hero/800/900" alt="Linen and ceramics arranged on an oak table" />
+      <img src="https://images.pexels.com/photos/6214155/pexels-photo-6214155.jpeg?auto=compress&cs=tinysrgb&w=800" alt="Linen and ceramics arranged on an oak table" />
     </div></section>
     <section className="wrap sec"><h2>Shop by category</h2>
       <div className="catgrid">{categories.map(c => (
