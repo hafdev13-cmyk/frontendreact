@@ -2,7 +2,6 @@ import { useState } from 'react'
 import { Link } from 'react-router-dom'
 import { products, categories, catSlug } from '../data/products'
 import ProductCard from '../components/ProductCard'
-
 export default function Home() {
   const [email, setEmail] = useState(''), [state, setState] = useState('')
   const best = [...products].sort((a, b) => b.reviews - a.reviews).slice(0, 4)
@@ -13,9 +12,12 @@ export default function Home() {
   }
   return (<>
     <section className="hero"><div className="wrap herogrid">
-      <div><h1>Goods that get better the longer you keep them.</h1>
+      <div><h1>that get better the longer you keep them.</h1>
         <p>Considered clothing, homeware and tools from makers we trust. Free delivery over $75.</p>
-        <Link className="btn" to="/shop">Shop the collection</Link></div>
+        <Link className="btn" to="/shop">Shop the collection</Link>
+         <Link className="btn" to="/store">Store the collection</Link>
+        
+        </div>
       <img src="https://images.pexels.com/photos/6214155/pexels-photo-6214155.jpeg?auto=compress&cs=tinysrgb&w=800" alt="Linen and ceramics arranged on an oak table" />
     </div></section>
     <section className="wrap sec"><h2>Shop by category</h2>
